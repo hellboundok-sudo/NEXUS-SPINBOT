@@ -1,0 +1,1239 @@
+﻿
+> Configure project :
+Fabric Loom: 1.5.5
+Found existing cache lock file, rebuilding loom cache. This may have been caused by a failed or canceled build.
+java.exe : Warning: Duplicate key: SHEEP_SHEARING (sheep_shearing)!
+At line:1 char:1
++ & 'C:\Users\trent.brown\OneDrive - Department of Education NT\Desktop ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: Duplic...heep_shearing)! 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Warning: Duplicate key: AIR (air)!
+Warning: Duplicate key: EMPTY (empty)!
+Warning: Duplicate key: DUMMY (dummy)!
+Warning: Duplicate key: DIMENSION (dimension)!
+Warning: Duplicate key: SYSTEM (System)!
+Warning: Duplicate key: TEMPLATE_POTTED_AZALEA_BUSH 
+(template_potted_azalea_bush)!
+Warning: Duplicate key: GENERATED (generated)!
+Warning: Duplicate key: ARMOR_STAND (armor_stand)!
+Warning: Duplicate key: ARMOR_STAND_SMALL (armor_stand_small)!
+Warning: Duplicate key: STANDING_BANNER (standing_banner)!
+Warning: Duplicate key: WALL_BANNER (wall_banner)!
+Warning: Duplicate key: BOGGED (bogged)!
+Warning: Duplicate key: BREEZE (breeze)!
+Warning: Duplicate key: CAMEL (camel)!
+Warning: Duplicate key: CAMEL_BABY (camel_baby)!
+Warning: Duplicate key: CAT_BABY (cat_baby)!
+Warning: Duplicate key: CAT (cat)!
+Warning: Duplicate key: CONDUIT (conduit)!
+Warning: Duplicate key: COPPER_GOLEM (copper_golem)!
+Warning: Duplicate key: CREAKING (creaking)!
+Warning: Duplicate key: CREEPER (creeper)!
+Warning: Duplicate key: DONKEY (donkey)!
+Warning: Duplicate key: DONKEY_BABY (donkey_baby)!
+Warning: Duplicate key: DROWNED_BABY (drowned_baby)!
+Warning: Duplicate key: DROWNED (drowned)!
+Warning: Duplicate key: GIANT (giant)!
+Warning: Duplicate key: HORSE (horse)!
+Warning: Duplicate key: HORSE_BABY (horse_baby)!
+Warning: Duplicate key: HUSK_BABY (husk_baby)!
+Warning: Duplicate key: HUSK (husk)!
+Warning: Duplicate key: LLAMA_BABY (llama_baby)!
+Warning: Duplicate key: LLAMA (llama)!
+Warning: Duplicate key: MULE (mule)!
+Warning: Duplicate key: MULE_BABY (mule_baby)!
+Warning: Duplicate key: PIGLIN_BABY (piglin_baby)!
+Warning: Duplicate key: PIGLIN_BRUTE (piglin_brute)!
+Warning: Duplicate key: PIGLIN (piglin)!
+Warning: Duplicate key: PIG_BABY (pig_baby)!
+Warning: Duplicate key: PIG (pig)!
+Warning: Duplicate key: PLAYER (player)!
+Warning: Duplicate key: PLAYER_SLIM (player_slim)!
+Warning: Duplicate key: SHEEP_BABY (sheep_baby)!
+Warning: Duplicate key: SHEEP (sheep)!
+Warning: Duplicate key: SKELETON_HORSE (skeleton_horse)!
+Warning: Duplicate key: SKELETON_HORSE_BABY (skeleton_horse_baby)!
+Warning: Duplicate key: SKELETON (skeleton)!
+Warning: Duplicate key: SLIME (slime)!
+Warning: Duplicate key: STRAY (stray)!
+Warning: Duplicate key: STRIDER (strider)!
+Warning: Duplicate key: STRIDER_BABY (strider_baby)!
+Warning: Duplicate key: TROPICAL_FISH_LARGE (tropical_fish_large)!
+Warning: Duplicate key: TROPICAL_FISH_SMALL (tropical_fish_small)!
+Warning: Duplicate key: WARDEN (warden)!
+Warning: Duplicate key: WITHER (wither)!
+Warning: Duplicate key: WITHER_SKELETON (wither_skeleton)!
+Warning: Duplicate key: ZOMBIE_BABY (zombie_baby)!
+Warning: Duplicate key: ZOMBIE_HORSE (zombie_horse)!
+Warning: Duplicate key: ZOMBIE_HORSE_BABY (zombie_horse_baby)!
+Warning: Duplicate key: ZOMBIE (zombie)!
+Warning: Duplicate key: ZOMBIE_VILLAGER_BABY (zombie_villager_baby)!
+Warning: Duplicate key: ZOMBIE_VILLAGER (zombie_villager)!
+Warning: Duplicate key: ZOMBIFIED_PIGLIN_BABY (zombified_piglin_baby)!
+Warning: Duplicate key: ZOMBIFIED_PIGLIN (zombified_piglin)!
+Warning: Duplicate key: CUSTOM_PAYLOAD (custom_payload)!
+Warning: Duplicate key: KEEP_ALIVE (keep_alive)!
+Warning: Duplicate key: FINISH_CONFIGURATION (finish_configuration)!
+Warning: Duplicate key: SELECT_KNOWN_PACKS (select_known_packs)!
+Warning: Duplicate key: CHANGE_DIFFICULTY (change_difficulty)!
+Warning: Duplicate key: CONTAINER_CLOSE (container_close)!
+Warning: Duplicate key: MOVE_VEHICLE (move_vehicle)!
+Warning: Duplicate key: PLAYER_ABILITIES (player_abilities)!
+Warning: Duplicate key: HELLO (hello)!
+Found 9235 interesting names.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'silent-spinbot'.
+> Could not resolve all files for configuration ':modImplementation'.
+   > Could not download fabric-api-0.138.4+1.21.10.jar 
+(net.fabricmc.fabric-api:fabric-api:0.138.4+1.21.10)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-api/0.138.4+1.21.10/fabric-api-0.138.4+1.21.10.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-api/0.138.4+1.21.10/fabric-api-0.138.4+1.21.10.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-convention-tags-v2-2.17.0+ff7bc77d6f.jar 
+(net.fabricmc.fabric-api:fabric-convention-tags-v2:2.17.0+ff7bc77d6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-convention-tags-v2/2.17.0+ff7bc77d6f/fabric-convention-tags-v2-2.17.
+0+ff7bc77d6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-convention-tags-v2/2.17.0+ff7bc77d6f/fabric-convention-tags-v2-2.17.0+ff7b
+c77d6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-model-loading-api-v1-6.0.5+3ffd6ef06f.jar 
+(net.fabricmc.fabric-api:fabric-model-loading-api-v1:6.0.5+3ffd6ef06f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-model-loading-api-v1/6.0.5+3ffd6ef06f/fabric-model-loading-api-v1-6.
+0.5+3ffd6ef06f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-model-loading-api-v1/6.0.5+3ffd6ef06f/fabric-model-loading-api-v1-6.0.5+3f
+fd6ef06f.jar'.
+            > No such host is known (maven.fabricmc.net)
+   > Could not download fabric-renderer-api-v1-7.2.3+9be2a36e6f.jar 
+(net.fabricmc.fabric-api:fabric-renderer-api-v1:7.2.3+9be2a36e6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-renderer-api-v1/7.2.3+9be2a36e6f/fabric-renderer-api-v1-7.2.3+9be2a3
+6e6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-renderer-api-v1/7.2.3+9be2a36e6f/fabric-renderer-api-v1-7.2.3+9be2a36e6f.j
+ar'.
+            > No such host is known (maven.fabricmc.net)
+   > Could not download fabric-lifecycle-events-v1-2.6.9+33df5e6e6f.jar 
+(net.fabricmc.fabric-api:fabric-lifecycle-events-v1:2.6.9+33df5e6e6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-lifecycle-events-v1/2.6.9+33df5e6e6f/fabric-lifecycle-events-v1-2.6.
+9+33df5e6e6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-lifecycle-events-v1/2.6.9+33df5e6e6f/fabric-lifecycle-events-v1-2.6.9+33df
+5e6e6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-message-api-v1-6.1.7+3154c1c86f.jar 
+(net.fabricmc.fabric-api:fabric-message-api-v1:6.1.7+3154c1c86f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-message-api-v1/6.1.7+3154c1c86f/fabric-message-api-v1-6.1.7+3154c1c8
+6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-message-api-v1/6.1.7+3154c1c86f/fabric-message-api-v1-6.1.7+3154c1c86f.jar
+'.
+            > maven.fabricmc.net
+   > Could not download fabric-particles-v1-4.2.3+a0ee59a46f.jar 
+(net.fabricmc.fabric-api:fabric-particles-v1:4.2.3+a0ee59a46f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-particles-v1/4.2.3+a0ee59a46f/fabric-particles-v1-4.2.3+a0ee59a46f.j
+ar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-particles-v1/4.2.3+a0ee59a46f/fabric-particles-v1-4.2.3+a0ee59a46f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-object-builder-api-v1-21.1.28+9bce411b6f.jar 
+(net.fabricmc.fabric-api:fabric-object-builder-api-v1:21.1.28+9bce411b6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-object-builder-api-v1/21.1.28+9bce411b6f/fabric-object-builder-api-v
+1-21.1.28+9bce411b6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-object-builder-api-v1/21.1.28+9bce411b6f/fabric-object-builder-api-v1-21.1
+.28+9bce411b6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-screen-handler-api-v1-1.3.151+d17682156f.jar 
+(net.fabricmc.fabric-api:fabric-screen-handler-api-v1:1.3.151+d17682156f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-screen-handler-api-v1/1.3.151+d17682156f/fabric-screen-handler-api-v
+1-1.3.151+d17682156f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-screen-handler-api-v1/1.3.151+d17682156f/fabric-screen-handler-api-v1-1.3.
+151+d17682156f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-registry-sync-v0-6.1.42+679c8c5c6f.jar 
+(net.fabricmc.fabric-api:fabric-registry-sync-v0:6.1.42+679c8c5c6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-registry-sync-v0/6.1.42+679c8c5c6f/fabric-registry-sync-v0-6.1.42+67
+9c8c5c6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-registry-sync-v0/6.1.42+679c8c5c6f/fabric-registry-sync-v0-6.1.42+679c8c5c
+6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-networking-api-v1-5.1.0+b095d8db6f.jar 
+(net.fabricmc.fabric-api:fabric-networking-api-v1:5.1.0+b095d8db6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-networking-api-v1/5.1.0+b095d8db6f/fabric-networking-api-v1-5.1.0+b0
+95d8db6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-networking-api-v1/5.1.0+b095d8db6f/fabric-networking-api-v1-5.1.0+b095d8db
+6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-rendering-fluids-v1-3.1.38+86b3ae576f.jar 
+(net.fabricmc.fabric-api:fabric-rendering-fluids-v1:3.1.38+86b3ae576f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-rendering-fluids-v1/3.1.38+86b3ae576f/fabric-rendering-fluids-v1-3.1
+.38+86b3ae576f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-rendering-fluids-v1/3.1.38+86b3ae576f/fabric-rendering-fluids-v1-3.1.38+86
+b3ae576f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-tag-api-v1-1.2.13+2fa446b26f.jar 
+(net.fabricmc.fabric-api:fabric-tag-api-v1:1.2.13+2fa446b26f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-tag-api-v1/1.2.13+2fa446b26f/fabric-tag-api-v1-1.2.13+2fa446b26f.jar
+'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-tag-api-v1/1.2.13+2fa446b26f/fabric-tag-api-v1-1.2.13+2fa446b26f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-resource-loader-v0-3.3.1+d4d4122a6f.jar 
+(net.fabricmc.fabric-api:fabric-resource-loader-v0:3.3.1+d4d4122a6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-resource-loader-v0/3.3.1+d4d4122a6f/fabric-resource-loader-v0-3.3.1+
+d4d4122a6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-resource-loader-v0/3.3.1+d4d4122a6f/fabric-resource-loader-v0-3.3.1+d4d412
+2a6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-resource-loader-v1-1.0.4+14959b836f.jar 
+(net.fabricmc.fabric-api:fabric-resource-loader-v1:1.0.4+14959b836f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-resource-loader-v1/1.0.4+14959b836f/fabric-resource-loader-v1-1.0.4+
+14959b836f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-resource-loader-v1/1.0.4+14959b836f/fabric-resource-loader-v1-1.0.4+14959b
+836f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-screen-api-v1-3.1.0+9c82a7986f.jar 
+(net.fabricmc.fabric-api:fabric-screen-api-v1:3.1.0+9c82a7986f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-screen-api-v1/3.1.0+9c82a7986f/fabric-screen-api-v1-3.1.0+9c82a7986f
+.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-screen-api-v1/3.1.0+9c82a7986f/fabric-screen-api-v1-3.1.0+9c82a7986f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-api-base-1.0.0+14b92d896f.jar 
+(net.fabricmc.fabric-api:fabric-api-base:1.0.0+14b92d896f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-api-base/1.0.0+14b92d896f/fabric-api-base-1.0.0+14b92d896f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-api-base/1.0.0+14b92d896f/fabric-api-base-1.0.0+14b92d896f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-biome-api-v1-16.1.0+c2417d4f6f.jar 
+(net.fabricmc.fabric-api:fabric-biome-api-v1:16.1.0+c2417d4f6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-biome-api-v1/16.1.0+c2417d4f6f/fabric-biome-api-v1-16.1.0+c2417d4f6f
+.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-biome-api-v1/16.1.0+c2417d4f6f/fabric-biome-api-v1-16.1.0+c2417d4f6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-block-api-v1-1.1.5+d17682156f.jar 
+(net.fabricmc.fabric-api:fabric-block-api-v1:1.1.5+d17682156f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-block-api-v1/1.1.5+d17682156f/fabric-block-api-v1-1.1.5+d17682156f.j
+ar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-block-api-v1/1.1.5+d17682156f/fabric-block-api-v1-1.1.5+d17682156f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-block-view-api-v2-1.0.34+e4fd1b926f.jar 
+(net.fabricmc.fabric-api:fabric-block-view-api-v2:1.0.34+e4fd1b926f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-block-view-api-v2/1.0.34+e4fd1b926f/fabric-block-view-api-v2-1.0.34+
+e4fd1b926f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-block-view-api-v2/1.0.34+e4fd1b926f/fabric-block-view-api-v2-1.0.34+e4fd1b
+926f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-client-gametest-api-v1-4.2.13+14b92d896f.jar 
+(net.fabricmc.fabric-api:fabric-client-gametest-api-v1:4.2.13+14b92d896f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-client-gametest-api-v1/4.2.13+14b92d896f/fabric-client-gametest-api-
+v1-4.2.13+14b92d896f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-client-gametest-api-v1/4.2.13+14b92d896f/fabric-client-gametest-api-v1-4.2
+.13+14b92d896f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-crash-report-info-v1-0.3.18+33df5e6e6f.jar 
+(net.fabricmc.fabric-api:fabric-crash-report-info-v1:0.3.18+33df5e6e6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-crash-report-info-v1/0.3.18+33df5e6e6f/fabric-crash-report-info-v1-0
+.3.18+33df5e6e6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-crash-report-info-v1/0.3.18+33df5e6e6f/fabric-crash-report-info-v1-0.3.18+
+33df5e6e6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-dimensions-v1-4.0.22+38b9cc196f.jar 
+(net.fabricmc.fabric-api:fabric-dimensions-v1:4.0.22+38b9cc196f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-dimensions-v1/4.0.22+38b9cc196f/fabric-dimensions-v1-4.0.22+38b9cc19
+6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-dimensions-v1/4.0.22+38b9cc196f/fabric-dimensions-v1-4.0.22+38b9cc196f.jar
+'.
+            > maven.fabricmc.net
+   > Could not download fabric-game-rule-api-v1-1.1.1+e47eaae56f.jar 
+(net.fabricmc.fabric-api:fabric-game-rule-api-v1:1.1.1+e47eaae56f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-game-rule-api-v1/1.1.1+e47eaae56f/fabric-game-rule-api-v1-1.1.1+e47e
+aae56f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-game-rule-api-v1/1.1.1+e47eaae56f/fabric-game-rule-api-v1-1.1.1+e47eaae56f
+.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-key-binding-api-v1-1.1.1+b3ba9c486f.jar 
+(net.fabricmc.fabric-api:fabric-key-binding-api-v1:1.1.1+b3ba9c486f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-key-binding-api-v1/1.1.1+b3ba9c486f/fabric-key-binding-api-v1-1.1.1+
+b3ba9c486f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-key-binding-api-v1/1.1.1+b3ba9c486f/fabric-key-binding-api-v1-1.1.1+b3ba9c
+486f.jar'.
+            > maven.fabricmc.net
+   > Could not download 
+fabric-resource-conditions-api-v1-5.0.28+33df5e6e6f.jar 
+(net.fabricmc.fabric-api:fabric-resource-conditions-api-v1:5.0.28+33df5e6e6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-resource-conditions-api-v1/5.0.28+33df5e6e6f/fabric-resource-conditi
+ons-api-v1-5.0.28+33df5e6e6f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-resource-conditions-api-v1/5.0.28+33df5e6e6f/fabric-resource-conditions-ap
+i-v1-5.0.28+33df5e6e6f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-serialization-api-v1-1.0.0+d857c9766f.jar 
+(net.fabricmc.fabric-api:fabric-serialization-api-v1:1.0.0+d857c9766f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-serialization-api-v1/1.0.0+d857c9766f/fabric-serialization-api-v1-1.
+0.0+d857c9766f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-serialization-api-v1/1.0.0+d857c9766f/fabric-serialization-api-v1-1.0.0+d8
+57c9766f.jar'.
+            > maven.fabricmc.net
+   > Could not download fabric-sound-api-v1-1.0.45+328a75ba6f.jar 
+(net.fabricmc.fabric-api:fabric-sound-api-v1:1.0.45+328a75ba6f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-sound-api-v1/1.0.45+328a75ba6f/fabric-sound-api-v1-1.0.45+328a75ba6f
+.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-sound-api-v1/1.0.45+328a75ba6f/fabric-sound-api-v1-1.0.45+328a75ba6f.jar'.
+            > maven.fabricmc.net
+   > Could not download 
+fabric-transitive-access-wideners-v1-6.5.3+41eb43436f.jar 
+(net.fabricmc.fabric-api:fabric-transitive-access-wideners-v1:6.5.3+41eb43436f)
+      > Could not get resource 'https://maven.fabricmc.net/net/fabricmc/fabric-
+api/fabric-transitive-access-wideners-v1/6.5.3+41eb43436f/fabric-transitive-acc
+ess-wideners-v1-6.5.3+41eb43436f.jar'.
+         > Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fa
+bric-transitive-access-wideners-v1/6.5.3+41eb43436f/fabric-transitive-access-wi
+deners-v1-6.5.3+41eb43436f.jar'.
+            > maven.fabricmc.net
+
+* Try:
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.ProjectConfigurationException: A problem occurred configuring 
+root project 'silent-spinbot'.
+	at org.gradle.configuration.project.LifecycleProjectEvaluator.wrapException(Li
+fecycleProjectEvaluator.java:84)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator.addConfiguration
+Failure(LifecycleProjectEvaluator.java:77)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator.access$500(Lifec
+ycleProjectEvaluator.java:55)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$NotifyAfterEvalu
+ate.run(LifecycleProjectEvaluator.java:255)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$EvaluateProject.
+lambda$run$0(LifecycleProjectEvaluator.java:114)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.lambda$applyToMutableState$1(DefaultProjectStateRegistry.java:407)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.lambda$fromMutableState$2(DefaultProjectStateRegistry.java:430)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withReplacedLocks(Defaul
+tWorkerLeaseService.java:360)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.fromMutableState(DefaultProjectStateRegistry.java:430)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.applyToMutableState(DefaultProjectStateRegistry.java:406)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$EvaluateProject.
+run(LifecycleProjectEvaluator.java:100)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator.evaluate(Lifecyc
+leProjectEvaluator.java:72)
+	at org.gradle.api.internal.project.DefaultProject.evaluate(DefaultProject.java
+:789)
+	at org.gradle.api.internal.project.DefaultProject.evaluate(DefaultProject.java
+:155)
+	at org.gradle.api.internal.project.ProjectLifecycleController.lambda$ensureSel
+fConfigured$2(ProjectLifecycleController.java:84)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(
+StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$maybeTransitionI
+fNotCurrentlyTransitioning$10(StateTransitionController.java:199)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:34)
+	at org.gradle.internal.model.StateTransitionController.maybeTransitionIfNotCur
+rentlyTransitioning(StateTransitionController.java:195)
+	at org.gradle.api.internal.project.ProjectLifecycleController.ensureSelfConfig
+ured(ProjectLifecycleController.java:84)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.ensureConfigured(DefaultProjectStateRegistry.java:381)
+	at org.gradle.execution.TaskPathProjectEvaluator.configure(TaskPathProjectEval
+uator.java:34)
+	at org.gradle.execution.TaskPathProjectEvaluator.configureHierarchy(TaskPathPr
+ojectEvaluator.java:48)
+	at org.gradle.configuration.DefaultProjectsPreparer.prepareProjects(DefaultPro
+jectsPreparer.java:42)
+	at org.gradle.configuration.BuildTreePreparingProjectsPreparer.prepareProjects
+(BuildTreePreparingProjectsPreparer.java:65)
+	at org.gradle.configuration.BuildOperationFiringProjectsPreparer$ConfigureBuil
+d.run(BuildOperationFiringProjectsPreparer.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.BuildOperationFiringProjectsPreparer.prepareProjec
+ts(BuildOperationFiringProjectsPreparer.java:40)
+	at org.gradle.initialization.VintageBuildModelController.lambda$prepareProject
+s$2(VintageBuildModelController.java:84)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(
+StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$transitionIfNotP
+reviously$11(StateTransitionController.java:213)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:34)
+	at org.gradle.internal.model.StateTransitionController.transitionIfNotPrevious
+ly(StateTransitionController.java:209)
+	at org.gradle.initialization.VintageBuildModelController.prepareProjects(Vinta
+geBuildModelController.java:84)
+	at org.gradle.initialization.VintageBuildModelController.prepareToScheduleTask
+s(VintageBuildModelController.java:71)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$prepareToS
+cheduleTasks$6(DefaultBuildLifecycleController.java:175)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(
+StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$maybeTransition$
+9(StateTransitionController.java:190)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:34)
+	at org.gradle.internal.model.StateTransitionController.maybeTransition(StateTr
+ansitionController.java:186)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.prepareToSchedule
+Tasks(DefaultBuildLifecycleController.java:173)
+	at org.gradle.internal.buildtree.DefaultBuildTreeWorkPreparer.scheduleRequeste
+dTasks(DefaultBuildTreeWorkPreparer.java:36)
+	at org.gradle.configurationcache.VintageBuildTreeWorkController$scheduleAndRun
+RequestedTasks$1.apply(VintageBuildTreeWorkController.kt:36)
+	at org.gradle.configurationcache.VintageBuildTreeWorkController$scheduleAndRun
+RequestedTasks$1.apply(VintageBuildTreeWorkController.kt:35)
+	at org.gradle.composite.internal.DefaultIncludedBuildTaskGraph.withNewWorkGrap
+h(DefaultIncludedBuildTaskGraph.java:112)
+	at org.gradle.configurationcache.VintageBuildTreeWorkController.scheduleAndRun
+RequestedTasks(VintageBuildTreeWorkController.kt:35)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.lambda$sc
+heduleAndRunTasks$1(DefaultBuildTreeLifecycleController.java:76)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.lambda$ru
+nBuild$4(DefaultBuildTreeLifecycleController.java:119)
+	at org.gradle.internal.model.StateTransitionController.lambda$transition$6(Sta
+teTransitionController.java:169)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$transition$7(Sta
+teTransitionController.java:169)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:44)
+	at org.gradle.internal.model.StateTransitionController.transition(StateTransit
+ionController.java:169)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.runBuild(
+DefaultBuildTreeLifecycleController.java:116)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.scheduleA
+ndRunTasks(DefaultBuildTreeLifecycleController.java:76)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.scheduleA
+ndRunTasks(DefaultBuildTreeLifecycleController.java:71)
+	at org.gradle.tooling.internal.provider.ExecuteBuildActionRunner.run(ExecuteBu
+ildActionRunner.java:31)
+	at org.gradle.launcher.exec.ChainingBuildActionRunner.run(ChainingBuildActionR
+unner.java:35)
+	at org.gradle.internal.buildtree.ProblemReportingBuildActionRunner.run(Problem
+ReportingBuildActionRunner.java:49)
+	at org.gradle.launcher.exec.BuildOutcomeReportingBuildActionRunner.run(BuildOu
+tcomeReportingBuildActionRunner.java:65)
+	at org.gradle.tooling.internal.provider.FileSystemWatchingBuildActionRunner.ru
+n(FileSystemWatchingBuildActionRunner.java:140)
+	at org.gradle.launcher.exec.BuildCompletionNotifyingBuildActionRunner.run(Buil
+dCompletionNotifyingBuildActionRunner.java:41)
+	at org.gradle.launcher.exec.RootBuildLifecycleBuildActionExecutor.lambda$execu
+te$0(RootBuildLifecycleBuildActionExecutor.java:40)
+	at org.gradle.composite.internal.DefaultRootBuildState.run(DefaultRootBuildSta
+te.java:123)
+	at org.gradle.launcher.exec.RootBuildLifecycleBuildActionExecutor.execute(Root
+BuildLifecycleBuildActionExecutor.java:40)
+	at org.gradle.internal.buildtree.InitDeprecationLoggingActionExecutor.execute(
+InitDeprecationLoggingActionExecutor.java:62)
+	at org.gradle.internal.buildtree.InitProblems.execute(InitProblems.java:38)
+	at org.gradle.internal.buildtree.DefaultBuildTreeContext.execute(DefaultBuildT
+reeContext.java:40)
+	at org.gradle.launcher.exec.BuildTreeLifecycleBuildActionExecutor.lambda$execu
+te$0(BuildTreeLifecycleBuildActionExecutor.java:71)
+	at org.gradle.internal.buildtree.BuildTreeState.run(BuildTreeState.java:60)
+	at org.gradle.launcher.exec.BuildTreeLifecycleBuildActionExecutor.execute(Buil
+dTreeLifecycleBuildActionExecutor.java:71)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor$3.call(RunA
+sBuildOperationBuildActionExecutor.java:61)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor$3.call(RunA
+sBuildOperationBuildActionExecutor.java:57)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuil
+dOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBu
+ildOperationExecutor.java:73)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor.execute(Run
+AsBuildOperationBuildActionExecutor.java:57)
+	at org.gradle.launcher.exec.RunAsWorkerThreadBuildActionExecutor.lambda$execut
+e$0(RunAsWorkerThreadBuildActionExecutor.java:36)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerL
+easeService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(Defaul
+tWorkerLeaseService.java:128)
+	at org.gradle.launcher.exec.RunAsWorkerThreadBuildActionExecutor.execute(RunAs
+WorkerThreadBuildActionExecutor.java:36)
+	at org.gradle.tooling.internal.provider.continuous.ContinuousBuildActionExecut
+or.execute(ContinuousBuildActionExecutor.java:110)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecutor.execut
+e(SubscribableBuildActionExecutor.java:64)
+	at org.gradle.internal.session.DefaultBuildSessionContext.execute(DefaultBuild
+SessionContext.java:46)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er$ActionImpl.apply(BuildSessionLifecycleBuildActionExecuter.java:92)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er$ActionImpl.apply(BuildSessionLifecycleBuildActionExecuter.java:80)
+	at 
+org.gradle.internal.session.BuildSessionState.run(BuildSessionState.java:69)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er.execute(BuildSessionLifecycleBuildActionExecuter.java:62)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er.execute(BuildSessionLifecycleBuildActionExecuter.java:41)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.ex
+ecute(StartParamsValidatingActionExecuter.java:64)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.ex
+ecute(StartParamsValidatingActionExecuter.java:32)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.
+execute(SessionFailureReportingActionExecuter.java:51)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.
+execute(SessionFailureReportingActionExecuter.java:39)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(Set
+upLoggingActionExecuter.java:47)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(Set
+upLoggingActionExecuter.java:31)
+	at org.gradle.launcher.daemon.server.exec.ExecuteBuild.doBuild(ExecuteBuild.ja
+va:65)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildComman
+dOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.WatchForDisconnection.execute(WatchF
+orDisconnection.java:39)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ResetDeprecationLogger.execute(Reset
+DeprecationLogger.java:29)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon.execut
+e(RequestStopIfSingleUsedDaemon.java:35)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.create(ForwardC
+lientInput.java:78)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.create(ForwardC
+lientInput.java:75)
+	at org.gradle.util.internal.Swapper.swap(Swapper.java:38)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput.execute(ForwardCl
+ientInput.java:75)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogAndCheckHealth.execute(LogAndChec
+kHealth.java:64)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at 
+org.gradle.launcher.daemon.server.exec.LogToClient.doBuild(LogToClient.java:63)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildComman
+dOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment.doBuild(Es
+tablishBuildEnvironment.java:84)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildComman
+dOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy$1.run(St
+artBuildOrRespondWithBusy.java:52)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator$1.run(DaemonStateC
+oordinator.java:297)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExec
+ute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManage
+dExecutor.java:47)
+Caused by: java.lang.RuntimeException: Failed to setup Minecraft, org.gradle.ap
+i.internal.artifacts.ivyservice.DefaultLenientConfiguration$ArtifactResolveExce
+ption: Could not resolve all files for configuration ':modImplementation'.
+	at net.fabricmc.loom.util.ExceptionUtil.createDescriptiveWrapper(ExceptionUtil
+.java:45)
+	at net.fabricmc.loom.configuration.CompileConfiguration.lambda$run$1(CompileCo
+nfiguration.java:102)
+	at net.fabricmc.loom.configuration.CompileConfiguration.lambda$afterEvaluation
+WithService$6(CompileConfiguration.java:284)
+	at net.fabricmc.loom.util.gradle.GradleUtils.lambda$afterSuccessfulEvaluation$
+0(GradleUtils.java:45)
+	at org.gradle.internal.code.DefaultUserCodeApplicationContext$CurrentApplicati
+on$1.execute(DefaultUserCodeApplicationContext.java:122)
+	at org.gradle.configuration.internal.DefaultListenerBuildOperationDecorator$Bu
+ildOperationEmittingAction$1.run(DefaultListenerBuildOperationDecorator.java:17
+3)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.internal.DefaultListenerBuildOperationDecorator$Bu
+ildOperationEmittingAction.execute(DefaultListenerBuildOperationDecorator.java:
+170)
+	at org.gradle.internal.event.BroadcastDispatch$ActionInvocationHandler.dispatc
+h(BroadcastDispatch.java:99)
+	at org.gradle.internal.event.BroadcastDispatch$ActionInvocationHandler.dispatc
+h(BroadcastDispatch.java:87)
+	at org.gradle.internal.event.AbstractBroadcastDispatch.dispatch(AbstractBroadc
+astDispatch.java:43)
+	at org.gradle.internal.event.BroadcastDispatch$SingletonDispatch.dispatch(Broa
+dcastDispatch.java:268)
+	at org.gradle.internal.event.BroadcastDispatch$SingletonDispatch.dispatch(Broa
+dcastDispatch.java:170)
+	at org.gradle.internal.event.AbstractBroadcastDispatch.dispatch(AbstractBroadc
+astDispatch.java:83)
+	at org.gradle.internal.event.AbstractBroadcastDispatch.dispatch(AbstractBroadc
+astDispatch.java:69)
+	at org.gradle.internal.event.BroadcastDispatch$CompositeDispatch.dispatch(Broa
+dcastDispatch.java:381)
+	at org.gradle.internal.event.BroadcastDispatch$CompositeDispatch.dispatch(Broa
+dcastDispatch.java:272)
+	at org.gradle.internal.event.ListenerBroadcast.dispatch(ListenerBroadcast.java
+:148)
+	at 
+org.gradle.internal.event.ListenerBroadcast.dispatch(ListenerBroadcast.java:37)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHand
+ler.invoke(ProxyDispatchAdapter.java:94)
+	at jdk.proxy1/jdk.proxy1.$Proxy50.afterEvaluate(Unknown Source)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$NotifyAfterEvalu
+ate$1.execute(LifecycleProjectEvaluator.java:247)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$NotifyAfterEvalu
+ate$1.execute(LifecycleProjectEvaluator.java:244)
+	at org.gradle.api.internal.project.DefaultProject.stepEvaluationListener(Defau
+ltProject.java:1496)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$NotifyAfterEvalu
+ate.run(LifecycleProjectEvaluator.java:253)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$EvaluateProject.
+lambda$run$0(LifecycleProjectEvaluator.java:114)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.lambda$applyToMutableState$1(DefaultProjectStateRegistry.java:407)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.lambda$fromMutableState$2(DefaultProjectStateRegistry.java:430)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withReplacedLocks(Defaul
+tWorkerLeaseService.java:360)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.fromMutableState(DefaultProjectStateRegistry.java:430)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.applyToMutableState(DefaultProjectStateRegistry.java:406)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$EvaluateProject.
+run(LifecycleProjectEvaluator.java:100)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator.evaluate(Lifecyc
+leProjectEvaluator.java:72)
+	at org.gradle.api.internal.project.DefaultProject.evaluate(DefaultProject.java
+:789)
+	at org.gradle.api.internal.project.DefaultProject.evaluate(DefaultProject.java
+:155)
+	at org.gradle.api.internal.project.ProjectLifecycleController.lambda$ensureSel
+fConfigured$2(ProjectLifecycleController.java:84)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(
+StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$maybeTransitionI
+fNotCurrentlyTransitioning$10(StateTransitionController.java:199)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:34)
+	at org.gradle.internal.model.StateTransitionController.maybeTransitionIfNotCur
+rentlyTransitioning(StateTransitionController.java:195)
+	at org.gradle.api.internal.project.ProjectLifecycleController.ensureSelfConfig
+ured(ProjectLifecycleController.java:84)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImp
+l.ensureConfigured(DefaultProjectStateRegistry.java:381)
+	at org.gradle.execution.TaskPathProjectEvaluator.configure(TaskPathProjectEval
+uator.java:34)
+	at org.gradle.execution.TaskPathProjectEvaluator.configureHierarchy(TaskPathPr
+ojectEvaluator.java:48)
+	at org.gradle.configuration.DefaultProjectsPreparer.prepareProjects(DefaultPro
+jectsPreparer.java:42)
+	at org.gradle.configuration.BuildTreePreparingProjectsPreparer.prepareProjects
+(BuildTreePreparingProjectsPreparer.java:65)
+	at org.gradle.configuration.BuildOperationFiringProjectsPreparer$ConfigureBuil
+d.run(BuildOperationFiringProjectsPreparer.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(Defaul
+tBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuild
+OperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBui
+ldOperationExecutor.java:68)
+	at org.gradle.configuration.BuildOperationFiringProjectsPreparer.prepareProjec
+ts(BuildOperationFiringProjectsPreparer.java:40)
+	at org.gradle.initialization.VintageBuildModelController.lambda$prepareProject
+s$2(VintageBuildModelController.java:84)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(
+StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$transitionIfNotP
+reviously$11(StateTransitionController.java:213)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:34)
+	at org.gradle.internal.model.StateTransitionController.transitionIfNotPrevious
+ly(StateTransitionController.java:209)
+	at org.gradle.initialization.VintageBuildModelController.prepareProjects(Vinta
+geBuildModelController.java:84)
+	at org.gradle.initialization.VintageBuildModelController.prepareToScheduleTask
+s(VintageBuildModelController.java:71)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$prepareToS
+cheduleTasks$6(DefaultBuildLifecycleController.java:175)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(
+StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$maybeTransition$
+9(StateTransitionController.java:190)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:34)
+	at org.gradle.internal.model.StateTransitionController.maybeTransition(StateTr
+ansitionController.java:186)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.prepareToSchedule
+Tasks(DefaultBuildLifecycleController.java:173)
+	at org.gradle.internal.buildtree.DefaultBuildTreeWorkPreparer.scheduleRequeste
+dTasks(DefaultBuildTreeWorkPreparer.java:36)
+	at org.gradle.configurationcache.VintageBuildTreeWorkController$scheduleAndRun
+RequestedTasks$1.apply(VintageBuildTreeWorkController.kt:36)
+	at org.gradle.configurationcache.VintageBuildTreeWorkController$scheduleAndRun
+RequestedTasks$1.apply(VintageBuildTreeWorkController.kt:35)
+	at org.gradle.composite.internal.DefaultIncludedBuildTaskGraph.withNewWorkGrap
+h(DefaultIncludedBuildTaskGraph.java:112)
+	at org.gradle.configurationcache.VintageBuildTreeWorkController.scheduleAndRun
+RequestedTasks(VintageBuildTreeWorkController.kt:35)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.lambda$sc
+heduleAndRunTasks$1(DefaultBuildTreeLifecycleController.java:76)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.lambda$ru
+nBuild$4(DefaultBuildTreeLifecycleController.java:119)
+	at org.gradle.internal.model.StateTransitionController.lambda$transition$6(Sta
+teTransitionController.java:169)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTrans
+itionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$transition$7(Sta
+teTransitionController.java:169)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.j
+ava:44)
+	at org.gradle.internal.model.StateTransitionController.transition(StateTransit
+ionController.java:169)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.runBuild(
+DefaultBuildTreeLifecycleController.java:116)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.scheduleA
+ndRunTasks(DefaultBuildTreeLifecycleController.java:76)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.scheduleA
+ndRunTasks(DefaultBuildTreeLifecycleController.java:71)
+	at org.gradle.tooling.internal.provider.ExecuteBuildActionRunner.run(ExecuteBu
+ildActionRunner.java:31)
+	at org.gradle.launcher.exec.ChainingBuildActionRunner.run(ChainingBuildActionR
+unner.java:35)
+	at org.gradle.internal.buildtree.ProblemReportingBuildActionRunner.run(Problem
+ReportingBuildActionRunner.java:49)
+	at org.gradle.launcher.exec.BuildOutcomeReportingBuildActionRunner.run(BuildOu
+tcomeReportingBuildActionRunner.java:65)
+	at org.gradle.tooling.internal.provider.FileSystemWatchingBuildActionRunner.ru
+n(FileSystemWatchingBuildActionRunner.java:140)
+	at org.gradle.launcher.exec.BuildCompletionNotifyingBuildActionRunner.run(Buil
+dCompletionNotifyingBuildActionRunner.java:41)
+	at org.gradle.launcher.exec.RootBuildLifecycleBuildActionExecutor.lambda$execu
+te$0(RootBuildLifecycleBuildActionExecutor.java:40)
+	at org.gradle.composite.internal.DefaultRootBuildState.run(DefaultRootBuildSta
+te.java:123)
+	at org.gradle.launcher.exec.RootBuildLifecycleBuildActionExecutor.execute(Root
+BuildLifecycleBuildActionExecutor.java:40)
+	at org.gradle.internal.buildtree.InitDeprecationLoggingActionExecutor.execute(
+InitDeprecationLoggingActionExecutor.java:62)
+	at org.gradle.internal.buildtree.InitProblems.execute(InitProblems.java:38)
+	at org.gradle.internal.buildtree.DefaultBuildTreeContext.execute(DefaultBuildT
+reeContext.java:40)
+	at org.gradle.launcher.exec.BuildTreeLifecycleBuildActionExecutor.lambda$execu
+te$0(BuildTreeLifecycleBuildActionExecutor.java:71)
+	at org.gradle.internal.buildtree.BuildTreeState.run(BuildTreeState.java:60)
+	at org.gradle.launcher.exec.BuildTreeLifecycleBuildActionExecutor.execute(Buil
+dTreeLifecycleBuildActionExecutor.java:71)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor$3.call(RunA
+sBuildOperationBuildActionExecutor.java:61)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor$3.call(RunA
+sBuildOperationBuildActionExecutor.java:57)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuil
+dOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBu
+ildOperationExecutor.java:73)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor.execute(Run
+AsBuildOperationBuildActionExecutor.java:57)
+	at org.gradle.launcher.exec.RunAsWorkerThreadBuildActionExecutor.lambda$execut
+e$0(RunAsWorkerThreadBuildActionExecutor.java:36)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerL
+easeService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(Defaul
+tWorkerLeaseService.java:128)
+	at org.gradle.launcher.exec.RunAsWorkerThreadBuildActionExecutor.execute(RunAs
+WorkerThreadBuildActionExecutor.java:36)
+	at org.gradle.tooling.internal.provider.continuous.ContinuousBuildActionExecut
+or.execute(ContinuousBuildActionExecutor.java:110)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecutor.execut
+e(SubscribableBuildActionExecutor.java:64)
+	at org.gradle.internal.session.DefaultBuildSessionContext.execute(DefaultBuild
+SessionContext.java:46)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er$ActionImpl.apply(BuildSessionLifecycleBuildActionExecuter.java:92)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er$ActionImpl.apply(BuildSessionLifecycleBuildActionExecuter.java:80)
+	at 
+org.gradle.internal.session.BuildSessionState.run(BuildSessionState.java:69)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er.execute(BuildSessionLifecycleBuildActionExecuter.java:62)
+	at org.gradle.tooling.internal.provider.BuildSessionLifecycleBuildActionExecut
+er.execute(BuildSessionLifecycleBuildActionExecuter.java:41)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.ex
+ecute(StartParamsValidatingActionExecuter.java:64)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.ex
+ecute(StartParamsValidatingActionExecuter.java:32)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.
+execute(SessionFailureReportingActionExecuter.java:51)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.
+execute(SessionFailureReportingActionExecuter.java:39)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(Set
+upLoggingActionExecuter.java:47)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(Set
+upLoggingActionExecuter.java:31)
+	at org.gradle.launcher.daemon.server.exec.ExecuteBuild.doBuild(ExecuteBuild.ja
+va:65)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildComman
+dOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.WatchForDisconnection.execute(WatchF
+orDisconnection.java:39)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ResetDeprecationLogger.execute(Reset
+DeprecationLogger.java:29)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon.execut
+e(RequestStopIfSingleUsedDaemon.java:35)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.create(ForwardC
+lientInput.java:78)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput$2.create(ForwardC
+lientInput.java:75)
+	at org.gradle.util.internal.Swapper.swap(Swapper.java:38)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput.execute(ForwardCl
+ientInput.java:75)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogAndCheckHealth.execute(LogAndChec
+kHealth.java:64)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at 
+org.gradle.launcher.daemon.server.exec.LogToClient.doBuild(LogToClient.java:63)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildComman
+dOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment.doBuild(Es
+tablishBuildEnvironment.java:84)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildComman
+dOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(Daemon
+CommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy$1.run(St
+artBuildOrRespondWithBusy.java:52)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator$1.run(DaemonStateC
+oordinator.java:297)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExec
+ute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManage
+dExecutor.java:47)
+Caused by: org.gradle.api.internal.artifacts.ivyservice.DefaultLenientConfigura
+tion$ArtifactResolveException: Could not resolve all files for configuration 
+':modImplementation'.
+	at org.gradle.api.internal.artifacts.ResolveExceptionContextualizer.mapFailure
+s(ResolveExceptionContextualizer.java:56)
+	at org.gradle.api.internal.artifacts.configurations.DefaultConfiguration$Defau
+ltResolutionHost.mapFailure(DefaultConfiguration.java:2321)
+	at org.gradle.api.internal.artifacts.configurations.ResolutionHost.rethrowFail
+ure(ResolutionHost.java:30)
+	at org.gradle.api.internal.artifacts.configurations.ResolutionBackedFileCollec
+tion.maybeThrowResolutionFailures(ResolutionBackedFileCollection.java:84)
+	at org.gradle.api.internal.artifacts.configurations.ResolutionBackedFileCollec
+tion.visitContents(ResolutionBackedFileCollection.java:74)
+	at org.gradle.api.internal.file.AbstractFileCollection.visitStructure(Abstract
+FileCollection.java:361)
+	at org.gradle.api.internal.artifacts.configurations.DefaultConfiguration.visit
+Contents(DefaultConfiguration.java:557)
+	at org.gradle.api.internal.file.AbstractFileCollection.getFiles(AbstractFileCo
+llection.java:124)
+	at org.gradle.api.internal.artifacts.configurations.DefaultUnlockedConfigurati
+on_Decorated.getFiles(Unknown Source)
+	at org.gradle.api.internal.artifacts.configurations.DefaultConfiguration.resol
+ve(DefaultConfiguration.java:547)
+	at net.fabricmc.loom.configuration.processors.SpecContextImpl.getDependentMods
+(SpecContextImpl.java:72)
+	at net.fabricmc.loom.configuration.processors.SpecContextImpl.create(SpecConte
+xtImpl.java:63)
+	at net.fabricmc.loom.configuration.processors.MinecraftJarProcessorManager.cre
+ate(MinecraftJarProcessorManager.java:70)
+	at net.fabricmc.loom.configuration.CompileConfiguration.setupMinecraft(Compile
+Configuration.java:161)
+	at net.fabricmc.loom.configuration.CompileConfiguration.lambda$run$1(CompileCo
+nfiguration.java:100)
+	... 181 more
+Caused by: org.gradle.internal.resolve.ArtifactResolveException: Could not 
+download fabric-api-0.138.4+1.21.10.jar 
+(net.fabricmc.fabric-api:fabric-api:0.138.4+1.21.10)
+	at org.gradle.api.internal.artifacts.repositories.resolver.ExternalResourceRes
+olver$RemoteRepositoryAccess.resolveArtifact(ExternalResourceResolver.java:471)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.CachingModuleCompon
+entRepository$ResolveAndCacheRepositoryAccess.resolveArtifact(CachingModuleComp
+onentRepository.java:463)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.ErrorHandlingModule
+ComponentRepository$ErrorHandlingModuleComponentRepositoryAccess.lambda$resolve
+Artifact$12(ErrorHandlingModuleComponentRepository.java:172)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.ErrorHandlingModule
+ComponentRepository$ErrorHandlingModuleComponentRepositoryAccess.tryResolveAndM
+aybeBlacklist(ErrorHandlingModuleComponentRepository.java:227)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.ErrorHandlingModule
+ComponentRepository$ErrorHandlingModuleComponentRepositoryAccess.performOperati
+onWithRetries(ErrorHandlingModuleComponentRepository.java:194)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.ErrorHandlingModule
+ComponentRepository$ErrorHandlingModuleComponentRepositoryAccess.resolveArtifac
+t(ErrorHandlingModuleComponentRepository.java:170)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.RepositoryChainArti
+factResolver.resolveArtifactLater(RepositoryChainArtifactResolver.java:76)
+	at org.gradle.api.internal.artifacts.ivyservice.ivyresolve.RepositoryChainArti
+factResolver.lambda$resolveArtifact$0(RepositoryChainArtifactResolver.java:64)
+	at org.gradle.internal.model.CalculatedValueContainerFactory$SupplierBackedCal
+culator.calculateValue(CalculatedValueContainerFactory.java:65)
+	at org.gradle.internal.model.CalculatedValueContainer$CalculationState.lambda$
+attachValue$0(CalculatedValueContainer.java:229)
+	at org.gradle.internal.Try.ofFailable(Try.java:41)
+	at org.gradle.internal.model.CalculatedValueContainer$CalculationState.attachV
+alue(CalculatedValueContainer.java:224)
+	at org.gradle.internal.model.CalculatedValueContainer.finalizeIfNotAlready(Cal
+culatedValueContainer.java:197)
+	at org.gradle.internal.model.CalculatedValueContainer.finalizeIfNotAlready(Cal
+culatedValueContainer.java:188)
+	at org.gradle.api.internal.artifacts.ivyservice.resolveengine.artifact.Artifac
+tBackedResolvedVariant$DownloadArtifactFile.run(ArtifactBackedResolvedVariant.j
+ava:189)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$QueueWorker.ex
+ecute(DefaultBuildOperationExecutor.java:238)
+	at org.gradle.internal.operations.DefaultBuildOperationQueue$WorkerRunnable.ru
+nOperation(DefaultBuildOperationQueue.java:272)
+	at org.gradle.internal.operations.DefaultBuildOperationQueue$WorkerRunnable.do
+RunBatch(DefaultBuildOperationQueue.java:253)
+	at org.gradle.internal.operations.DefaultBuildOperationQueue$WorkerRunnable.la
+mbda$runBatch$0(DefaultBuildOperationQueue.java:238)
+	at org.gradle.internal.resources.AbstractResourceLockRegistry.whileDisallowing
+LockChanges(AbstractResourceLockRegistry.java:50)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.whileDisallowingProjectL
+ockChanges(DefaultWorkerLeaseService.java:236)
+	at org.gradle.internal.operations.DefaultBuildOperationQueue$WorkerRunnable.la
+mbda$runBatch$1(DefaultBuildOperationQueue.java:238)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerL
+easeService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(Defaul
+tWorkerLeaseService.java:128)
+	at org.gradle.internal.operations.DefaultBuildOperationQueue$WorkerRunnable.ru
+nBatch(DefaultBuildOperationQueue.java:224)
+	at org.gradle.internal.operations.DefaultBuildOperationQueue$WorkerRunnable.ru
+n(DefaultBuildOperationQueue.java:192)
+	... 2 more
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.6/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+Caused by: org.gradle.api.resources.ResourceException: Could not get resource '
+https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.138.4+1.21.10/f
+abric-api-0.138.4+1.21.10.jar'.
+	at org.gradle.internal.resource.ResourceExceptions.failure(ResourceExceptions.
+java:74)
+	at org.gradle.internal.resource.ResourceExceptions.getFailed(ResourceException
+s.java:57)
+	at org.gradle.api.internal.artifacts.repositories.resolver.DefaultExternalReso
+urceArtifactResolver.downloadByCoords(DefaultExternalResourceArtifactResolver.j
+ava:154)
+	at org.gradle.api.internal.artifacts.repositories.resolver.DefaultExternalReso
+urceArtifactResolver.downloadStaticResource(DefaultExternalResourceArtifactReso
+lver.java:94)
+	at org.gradle.api.internal.artifacts.repositories.resolver.DefaultExternalReso
+urceArtifactResolver.resolveArtifact(DefaultExternalResourceArtifactResolver.ja
+va:62)
+	at org.gradle.api.internal.artifacts.repositories.resolver.ExternalResourceRes
+olver$RemoteRepositoryAccess.resolveArtifact(ExternalResourceResolver.java:464)
+	... 31 more
+Caused by: org.gradle.internal.resource.transport.http.HttpRequestException: 
+Could not GET 'https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.
+138.4+1.21.10/fabric-api-0.138.4+1.21.10.jar'.
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.createHttpRequ
+estException(HttpClientHelper.java:122)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.performRequest
+(HttpClientHelper.java:116)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.performRawGet(
+HttpClientHelper.java:98)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.performGet(Htt
+pClientHelper.java:103)
+	at org.gradle.internal.resource.transport.http.HttpResourceAccessor.openResour
+ce(HttpResourceAccessor.java:45)
+	at org.gradle.internal.resource.transport.http.HttpResourceAccessor.openResour
+ce(HttpResourceAccessor.java:30)
+	at org.gradle.internal.resource.transfer.AbstractExternalResourceAccessor.with
+Content(AbstractExternalResourceAccessor.java:32)
+	at org.gradle.internal.resource.transfer.DefaultExternalResourceConnector.with
+Content(DefaultExternalResourceConnector.java:59)
+	at org.gradle.internal.resource.transfer.ProgressLoggingExternalResourceAccess
+or$DownloadOperation.call(ProgressLoggingExternalResourceAccessor.java:123)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuil
+dOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBu
+ildOperationExecutor.java:73)
+	at org.gradle.internal.resource.transfer.ProgressLoggingExternalResourceAccess
+or.withContent(ProgressLoggingExternalResourceAccessor.java:46)
+	at org.gradle.internal.resource.transfer.AccessorBackedExternalResource.withCo
+ntentIfPresent(AccessorBackedExternalResource.java:103)
+	at org.gradle.internal.resource.transfer.DefaultCacheAwareExternalResourceAcce
+ssor.copyToCache(DefaultCacheAwareExternalResourceAccessor.java:188)
+	at org.gradle.internal.resource.transfer.DefaultCacheAwareExternalResourceAcce
+ssor.lambda$getResource$1(DefaultCacheAwareExternalResourceAccessor.java:86)
+	at org.gradle.cache.internal.ProducerGuard$AdaptiveProducerGuard.guardByKey(Pr
+oducerGuard.java:97)
+	at org.gradle.internal.resource.transfer.DefaultCacheAwareExternalResourceAcce
+ssor.getResource(DefaultCacheAwareExternalResourceAccessor.java:80)
+	at org.gradle.api.internal.artifacts.repositories.resolver.DefaultExternalReso
+urceArtifactResolver.downloadByCoords(DefaultExternalResourceArtifactResolver.j
+ava:149)
+	... 34 more
+Caused by: java.net.UnknownHostException: maven.fabricmc.net
+	at org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDns
+Resolver.java:45)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(Defau
+ltHttpClientConnectionOperator.java:112)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(Poolin
+gHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec
+.java:393)
+	at 
+org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient
+.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient
+.java:83)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.performHttpReq
+uest(HttpClientHelper.java:199)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.performHttpReq
+uest(HttpClientHelper.java:175)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.executeGetOrHe
+ad(HttpClientHelper.java:164)
+	at org.gradle.internal.resource.transport.http.HttpClientHelper.performRequest
+(HttpClientHelper.java:112)
+	... 56 more
+
+
+BUILD FAILED in 3m 57s

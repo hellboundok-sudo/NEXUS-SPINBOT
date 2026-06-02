@@ -1,0 +1,75 @@
+buildscript {
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+        maven {
+            url = uri('https://maven.fabricmc.net/')
+        }
+        mavenCentral()
+    }
+    dependencies {
+        classpath files('libs/fabric-loom-1.5.5.jar')
+        classpath 'commons-io:commons-io:2.15.1'
+        classpath 'com.google.code.gson:gson:2.10.1'
+        classpath 'com.google.guava:guava:33.0.0-jre'
+        classpath 'org.ow2.asm:asm:9.6'
+        classpath 'org.ow2.asm:asm-analysis:9.6'
+        classpath 'org.ow2.asm:asm-commons:9.6'
+        classpath 'org.ow2.asm:asm-tree:9.6'
+        classpath 'org.ow2.asm:asm-util:9.6'
+        classpath 'net.fabricmc:stitch:0.6.2'
+        classpath 'net.fabricmc:tiny-remapper:0.10.0'
+        classpath 'net.fabricmc:access-widener:2.1.0'
+        classpath 'net.fabricmc:mapping-io:0.5.1'
+        classpath 'net.fabricmc:lorenz-tiny:4.0.2'
+        classpath 'net.fabricmc:mercury:0.4.1'
+        classpath 'org.jetbrains.kotlinx:kotlinx-metadata-jvm:0.8.0'
+    }
+}
+
+apply plugin: 'fabric-loom'
+apply plugin: 'maven-publish'
+
+group = 'com.nexus'
+version = '1.0.0'
+archivesBaseName = 'silent-spinbot'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = uri('https://maven.fabricmc.net/')
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings "net.fabricmc:yarn:${minecraft_version}+build.2"
+    modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+tasks.processResources {
+    inputs.properties(version: project.version)
+    filesMatching('fabric.mod.json') {
+        expand(project.properties)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+java {
+    withSourcesJar()
+}
+
+jar {
+    from('src/main/resources')
+}

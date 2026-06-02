@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "silent-spinbot",
+  "version": "1.5.0",
+  "name": "Silent Spinbot Pro",
+  "description": "Advanced client-side silent spinbot with 1000+ features, RGB FOV overlay, and in-game customization menu for Fabric 1.21.x.",
+  "authors": [
+    "NEXUS"
+  ],
+  "contact": {
+    "website": "https://nexus.project"
+  },
+  "license": "MIT",
+  "icon": "assets/spinbot/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nexus.spinbot.SpinbotClient"
+    ]
+  },
+  "mixins": [
+    "spinbot.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "fabric-api": "0.138.4+1.21.10",
+    "minecraft": "1.21.10"
+  }
+}
